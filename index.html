@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mempertahankan Kemerdekaan Indonesia (1945–1949)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        merah: '#B91C1C',
+                        merahGelap: '#991B1B',
+                        krem: '#FAF8F5',
+                        kremGelap: '#F3EFEA',
+                        emas: '#D97706',
+                        emasMuda: '#FEF3C7',
+                        teksUtama: '#1F2937',
+                        teksSekunder: '#4B5563'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-krem text-teksUtama font-sans antialiased selection:bg-merah selection:text-white">
+
+    <!-- Navbar Sticky -->
+    <nav class="sticky top-0 z-40 bg-krem/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Brand -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-8 h-8 rounded-lg overflow-hidden shadow-sm border border-stone-300 flex flex-col">
+                        <div class="h-1/2 bg-merah w-full"></div>
+                        <div class="h-1/2 bg-white w-full"></div>
+                    </div>
+                    <span class="font-serif font-bold text-lg text-teksUtama tracking-tight group-hover:text-merah transition-colors">
+                        Jejak <span class="text-merah">1945–1949</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-1">
+                    <a href="#konteks" class="px-3 py-2 rounded-lg text-sm font-medium text-teksSekunder hover:text-merah hover:bg-red-50 transition">Latar Belakang</a>
+                    <a href="#revolusi-fisik" class="px-3 py-2 rounded-lg text-sm font-medium text-teksSekunder hover:text-merah hover:bg-red-50 transition">Revolusi Fisik</a>
+                    <a href="#diplomasi" class="px-3 py-2 rounded-lg text-sm font-medium text-teksSekunder hover:text-merah hover:bg-red-50 transition">Diplomasi</a>
+                    <a href="#linimasa" class="ml-1 px-4 py-2 rounded-xl text-sm font-semibold bg-merah text-white hover:bg-merahGelap shadow-sm transition">Linimasa</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="p-2.5 rounded-xl text-teksUtama hover:bg-stone-200 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-krem border-b border-stone-200 px-4 pt-2 pb-4 space-y-1">
+            <a href="#konteks" class="block px-3 py-2.5 rounded-xl text-base font-medium text-teksUtama hover:bg-red-50 hover:text-merah">Latar Belakang</a>
+            <a href="#revolusi-fisik" class="block px-3 py-2.5 rounded-xl text-base font-medium text-teksUtama hover:bg-red-50 hover:text-merah">Revolusi Fisik</a>
+            <a href="#diplomasi" class="block px-3 py-2.5 rounded-xl text-base font-medium text-teksUtama hover:bg-red-50 hover:text-merah">Jalur Diplomasi</a>
+            <a href="#linimasa" class="block px-3 py-2.5 rounded-xl text-base font-semibold bg-merah text-white text-center mt-2">Linimasa 1945–1949</a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <header class="relative overflow-hidden bg-gradient-to-b from-kremGelap via-krem to-krem pt-12 pb-16 md:pt-20 md:pb-24 border-b border-stone-200/80">
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 right-0 -mt-16 -mr-16 w-72 h-72 rounded-full bg-merah/5 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -mb-16 -ml-16 w-72 h-72 rounded-full bg-emas/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100/80 border border-amber-300/60 text-amber-900 text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-merah animate-pulse"></span>
+                Sejarah Nasional Indonesia • Era Revolusi Kemerdekaan
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-extrabold text-teksUtama leading-tight tracking-tight mb-6">
+                Mempertahankan Kemerdekaan Indonesia <span class="text-merah block sm:inline">(1945–1949)</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-teksSekunder leading-relaxed mb-10">
+                Kemerdekaan tidak berhenti pada pembacaan teks Proklamasi. Selama empat tahun penuh, bangsa Indonesia memadukan ketajaman <strong>perjuangan bersenjata (revolusi fisik)</strong> dan kecerdikan <strong>meja perundingan (diplomasi)</strong> demi kedaulatan penuh.
+            </p>
+
+            <!-- Tombol Navigasi Cepat -->
+            <div class="flex flex-wrap justify-center gap-3 sm:gap-4">
+                <a href="#revolusi-fisik" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-merah hover:bg-merahGelap text-white font-semibold shadow-md hover:shadow-lg transform hover:-translate-y-0.5 transition-all">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path></svg>
+                    Revolusi Fisik
+                </a>
+                <a href="#diplomasi" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-amber-50 text-teksUtama border-2 border-emas font-semibold shadow-sm hover:shadow-md transform hover:-translate-y-0.5 transition-all">
+                    <svg class="w-5 h-5 text-emas" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                    Jalur Diplomasi
+                </a>
+                <a href="#linimasa" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl bg-stone-200/70 hover:bg-stone-200 text-teksUtama font-semibold transition-all">
+                    Linimasa
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. RINGKASAN KONTEKS SEJARAH -->
+    <section id="konteks" class="py-16 md:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 md:p-12 shadow-sm border border-stone-200/80">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-emas">Latar Belakang Perjuangan</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-teksUtama">
+                        Mengapa Indonesia Harus Berjuang Kembali Setelah 17 Agustus 1945?
+                    </h2>
+                    <p class="text-teksSekunder leading-relaxed">
+                        Setelah Jepang menyerah kepada Sekutu pada Agustus 1945, Indonesia memproklamasikan kemerdekaannya. Namun, pasukan Sekutu yang tergabung dalam <strong>AFNEI</strong> (<em>Allied Forces Netherlands East Indies</em>) mendarat di Indonesia pada September 1945 untuk melucuti tentara Jepang dan membebaskan tawanan perang.
+                    </p>
+                    <p class="text-teksSekunder leading-relaxed">
+                        Masalah besar muncul karena kedatangan Sekutu ternyata <strong>diboncengi oleh NICA</strong> (<em>Netherlands Indies Civil Administration</em>)—pemerintahan sipil Belanda yang berniat menjajah kembali Indonesia dan menganggap kemerdekaan RI tidak sah.
+                    </p>
+                </div>
+
+                <!-- 2 Pilar Strategi -->
+                <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                    <div class="p-5 rounded-2xl bg-red-50/70 border border-red-200/80">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="w-9 h-9 rounded-xl bg-merah text-white flex items-center justify-center font-bold text-sm">01</span>
+                            <h3 class="font-serif font-bold text-lg text-merah">Revolusi Fisik</h3>
+                        </div>
+                        <p class="text-sm text-teksSekunder leading-relaxed">
+                            Perlawanan bersenjata oleh TKR/TNI bersama laskar rakyat di berbagai daerah untuk mempertahankan wilayah dari agresi militer.
+                        </p>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                        <div class="flex items-center gap-3 mb-2">
+                            <span class="w-9 h-9 rounded-xl bg-emas text-white flex items-center justify-center font-bold text-sm">02</span>
+                            <h3 class="font-serif font-bold text-lg text-amber-800">Perjuangan Diplomasi</h3>
+                        </div>
+                        <p class="text-sm text-teksSekunder leading-relaxed">
+                            Perundingan politik dan lobi internasional untuk meraih pengakuan kedaulatan secara <em>de facto</em> maupun <em>de jure</em> dari dunia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. BAGIAN INTERAKTIF 1: REVOLUSI FISIK -->
+    <section id="revolusi-fisik" class="py-16 md:py-20 bg-kremGelap/70 border-y border-stone-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3 py-1 rounded-full bg-red-100 text-merah text-xs font-bold uppercase tracking-wider mb-3">
+                    Perjuangan Bersenjata
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-teksUtama mb-4">
+                    Palagan Revolusi Fisik
+                </h2>
+                <p class="text-teksSekunder">
+                    Klik pada setiap kartu peristiwa heroik di bawah ini untuk membaca kisah lengkap, latar belakang, dan dampaknya terhadap kemerdekaan Indonesia.
+                </p>
+            </div>
+
+            <!-- Grid Kartu Revolusi Fisik (Di-render via JS) -->
+            <div id="fisik-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. BAGIAN INTERAKTIF 2: JALUR DIPLOMASI -->
+    <section id="diplomasi" class="py-16 md:py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-3">
+                Meja Perundingan
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-teksUtama mb-4">
+                Perjuangan Jalur Diplomasi
+            </h2>
+            <p class="text-teksSekunder">
+                Pilih salah satu perundingan penting di bawah ini untuk menelusuri delegasi, poin utama kesepakatan, serta dampak strategisnya bagi Republik Indonesia.
+            </p>
+        </div>
+
+        <!-- Interactive Tabs Container -->
+        <div class="bg-white rounded-3xl shadow-sm border border-stone-200 overflow-hidden">
+            <!-- Tab Buttons -->
+            <div id="diplomasi-tabs" class="grid grid-cols-2 lg:grid-cols-4 bg-kremGelap border-b border-stone-200 p-2 gap-2">
+                <!-- Tabs injected here -->
+            </div>
+
+            <!-- Tab Content Area -->
+            <div id="diplomasi-content" class="p-6 sm:p-10 transition-all duration-300">
+                <!-- Content injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LINIMASA INTERAKTIF (1945–1949) -->
+    <section id="linimasa" class="py-16 md:py-20 bg-kremGelap/70 border-t border-stone-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block px-3 py-1 rounded-full bg-stone-200 text-teksUtama text-xs font-bold uppercase tracking-wider mb-3">
+                    Kronologi Sejarah
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-teksUtama mb-4">
+                    Linimasa Perjuangan (1945–1949)
+                </h2>
+                <p class="text-teksSekunder mb-8">
+                    Lihat bagaimana strategi pertempuran senjata dan perundingan diplomasi berjalan saling melengkapi dari tahun ke tahun.
+                </p>
+
+                <!-- Filter Buttons -->
+                <div class="inline-flex flex-wrap justify-center gap-2 p-1.5 bg-white rounded-2xl border border-stone-200 shadow-sm">
+                    <button onclick="filterTimeline('semua')" data-filter="semua" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-teksUtama text-white transition">
+                        Semua Peristiwa
+                    </button>
+                    <button onclick="filterTimeline('fisik')" data-filter="fisik" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold text-teksSekunder hover:bg-red-50 hover:text-merah transition">
+                        Revolusi Fisik
+                    </button>
+                    <button onclick="filterTimeline('diplomasi')" data-filter="diplomasi" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold text-teksSekunder hover:bg-amber-50 hover:text-amber-800 transition">
+                        Jalur Diplomasi
+                    </button>
+                </div>
+            </div>
+
+            <!-- Timeline Vertical List -->
+            <div class="relative mt-10">
+                <!-- Vertical Center Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-stone-300"></div>
+                <div class="md:hidden absolute left-4 top-0 h-full w-0.5 bg-stone-300"></div>
+
+                <div id="timeline-container" class="space-y-8">
+                    <!-- Timeline items injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER EDUKATIF -->
+    <footer class="bg-stone-900 text-stone-300 py-14 border-t-4 border-merah">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <blockquote class="font-serif italic text-xl sm:text-2xl text-white max-w-3xl mx-auto mb-4 leading-relaxed">
+                “Perjuanganku lebih mudah karena mengusir penjajah, tapi perjuanganmu akan lebih sulit karena melawan bangsamu sendiri.”
+            </blockquote>
+            <p class="text-emas font-semibold text-sm tracking-wide uppercase mb-8">
+                — Ir. Soekarno, Presiden Pertama Republik Indonesia
+            </p>
+            <div class="h-px bg-stone-800 max-w-xs mx-auto mb-6"></div>
+            <p class="text-xs text-stone-400">
+                Media Edukasi Sejarah Indonesia (1945–1949) • Dirancang untuk menumbuhkan semangat cinta tanah air dan literasi sejarah.
+            </p>
+        </div>
+    </footer>
+
+    <!-- MODAL DETAIL REVOLUSI FISIK -->
+    <div id="event-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/70 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone-200 animate-[fadeIn_0.2s_ease-out]">
+            <div class="p-6 sm:p-8">
+                <div class="flex items-start justify-between gap-4 pb-4 border-b border-stone-100">
+                    <div>
+                        <span id="modal-date" class="inline-block px-3 py-1 rounded-full bg-red-100 text-merah text-xs font-bold mb-2"></span>
+                        <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-teksUtama"></h3>
+                    </div>
+                    <button onclick="closeModal()" aria-label="Tutup" class="p-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-teksUtama transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+
+                <div class="mt-5 space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-krem p-4 rounded-2xl border border-stone-200/70 text-sm">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-stone-400 block">Lokasi Peristiwa</span>
+                            <span id="modal-location" class="font-semibold text-teksUtama"></span>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase text-stone-400 block">Tokoh Kunci</span>
+                            <span id="modal-figures" class="font-semibold text-teksUtama"></span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-teksUtama text-sm uppercase tracking-wider mb-2">Kronologi & Latar Belakang</h4>
+                        <p id="modal-story" class="text-teksSekunder leading-relaxed text-sm sm:text-base"></p>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200/80">
+                        <h4 class="font-bold text-amber-900 text-sm mb-1">Makna & Dampak Sejarah</h4>
+                        <p id="modal-impact" class="text-amber-900/90 text-sm leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-stone-100 flex justify-end">
+                    <button onclick="closeModal()" class="px-5 py-2.5 rounded-xl bg-merah hover:bg-merahGelap text-white text-sm font-semibold transition">
+                        Tutup Detail
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT DATA & INTERACTIVITY -->
+    <script>
+        // --- 1. DATA REVOLUSI FISIK ---
+        const dataFisik = [
+            {
+                id: 'surabaya',
+                title: 'Pertempuran 10 November Surabaya',
+                date: '10 November 1945',
+                location: 'Surabaya, Jawa Timur',
+                figures: 'Bung Tomo, Gubernur Suryo, Mayjen Sungkono, Brigjen A.W.S. Mallaby',
+                summary: 'Pertempuran terbesar pasca-Proklamasi yang dipicu tewasnya Brigjen Mallaby dan ultimatum Inggris agar rakyat Surabaya menyerah.',
+                story: 'Ketegangan bermula saat tentara Inggris (AFNEI) mendarat di Surabaya dan membebaskan tawanan Belanda. Insiden perobekan bendera Belanda di Hotel Yamato serta tewasnya Brigjen A.W.S. Mallaby memicu kemarahan Inggris. Mayor Jenderal Mansergh mengeluarkan ultimatum agar rakyat Surabaya menyerahkan senjata paling lambat 10 November 1945 pukul 06.00 pagi. Rakyat Surabaya menolak dan bertempur habis-habisan selama tiga minggu yang dibakar semangatnya oleh pidato berapi-api Bung Tomo melalui radio.',
+                impact: 'Menunjukkan kepada dunia internasional bahwa kemerdekaan Indonesia didukung penuh oleh seluruh rakyat hingga titik darah penghabisan. Tanggal 10 November kini diperingati sebagai Hari Pahlawan.'
+            },
+            {
+                id: 'ambarawa',
+                title: 'Pertempuran Ambarawa',
+                date: '20 Nov – 15 Des 1945',
+                location: 'Ambarawa, Jawa Tengah',
+                figures: 'Kolonel Soedirman, Letkol Isdiman',
+                summary: 'Keberhasilan taktik "Supit Urang" (pengepungan rangkap) yang dipimpin Kolonel Soedirman memukul mundur pasukan Sekutu ke Semarang.',
+                story: 'Pasukan Sekutu mendarat di Semarang dan bergerak menuju Magelang serta Ambarawa untuk membebaskan tawanan perang Belanda, namun justru mempersenjatai mereka. Pertempuran pecah dan menewaskan Letkol Isdiman. Kolonel Soedirman turun langsung memimpin pasukan TKR dengan menerapkan taktik gelar "Supit Urang"—mengepung musuh dari dua sisi hingga jalur suplai terputus. Pada 15 Desember 1945, Sekutu berhasil dipukul mundur hingga ke Semarang.',
+                impact: 'Kemenangan gemilang TKR tanpa bantuan asing ini diabadikan dengan berdirinya Monumen Palagan Ambarawa dan diperingati sebagai Hari Juang Kartika TNI AD.'
+            },
+            {
+                id: 'bandung',
+                title: 'Bandung Lautan Api',
+                date: '23–24 Maret 1946',
+                location: 'Bandung, Jawa Barat',
+                figures: 'Kolonel A.H. Nasution, Mohammad Toha, Ramdan',
+                summary: 'Aksi bumi hangus Kota Bandung bagian selatan oleh pejuang dan rakyat agar fasilitas vital tidak dimanfaatkan oleh tentara Sekutu dan NICA.',
+                story: 'Sekutu mengeluarkan ultimatum agar Tentara Republik Indonesia (TRI) mengosongkan kota Bandung bagian selatan sejauh 11 km. Daripada menyerahkan kota dan gedung-gedung penting secara utuh kepada Sekutu dan NICA sebagai markas militer, Kolonel A.H. Nasution bersama rakyat memutuskan membumihanguskan Bandung Selatan sebelum mengungsi ke pegunungan. Dalam aksi heroik ini, Mohammad Toha gugur saat meledakkan gudang mesiu milik Sekutu di Dayeuhkolot.',
+                impact: 'Menjadi simbol pengorbanan luar biasa rakyat Indonesia yang rela kehilangan harta benda demi menjaga kehormatan dan kedaulatan Republik.'
+            },
+            {
+                id: 'medan-margarana',
+                title: 'Medan Area & Puputan Margarana',
+                date: 'Des 1945 – Nov 1946',
+                location: 'Medan (Sumut) & Tabanan (Bali)',
+                figures: 'Achmad Tahir (Medan), Letkol I Gusti Ngurah Rai (Bali)',
+                summary: 'Perlawanan serentak di luar Pulau Jawa: pertempuran kota di Medan dan perang habis-habisan (Puputan) pasukan Ciung Wanara di Bali.',
+                story: 'Di Sumatra Utara, pasukan Sekutu dan NICA memasang papan batas wilayah "Fixed Boundaries Medan Area" yang memicu perlawanan sengit para pemuda dan TKR sejak Desember 1945. Sementara itu di Bali, Letkol I Gusti Ngurah Rai menolak ajakan Belanda membentuk Negara Indonesia Timur. Bersama pasukan "Ciung Wanara", ia bertempur sampai titik darah penghabisan (Puputan) di Desa Marga, Tabanan pada 20 November 1946.',
+                impact: 'Membuktikan bahwa perlawanan mempertahankan kemerdekaan terjadi merata di seluruh Nusantara, bukan hanya di Pulau Jawa.'
+            },
+            {
+                id: 'so-1-maret',
+                title: 'Serangan Umum 1 Maret 1949',
+                date: '1 Maret 1949',
+                location: 'Yogyakarta (Ibu Kota RI saat itu)',
+                figures: 'Sri Sultan Hamengkubuwono IX, Jenderal Soedirman, Letkol Soeharto',
+                summary: 'Serangan kilat selama 6 jam menduduki Yogyakarta untuk membuktikan kepada dunia dan PBB bahwa TNI masih kuat dan RI masih ada.',
+                story: 'Setelah Agresi Militer Belanda II (Desember 1948) menawan Soekarno-Hatta, Belanda menyebarkan propaganda di PBB bahwa TNI dan Republik Indonesia sudah hancur. Atas gagasan Sri Sultan Hamengkubuwono IX yang disetujui Jenderal Soedirman, pasukan TNI di bawah pimpinan Letkol Soeharto melancarkan serangan serentak pada 1 Maret 1949 pukul 06.00 pagi tepat saat sirene jam malam berakhir. TNI berhasil menguasai pusat kota Yogyakarta selama 6 jam sebelum mundur teratur.',
+                impact: 'Berita keberhasilan serangan ini disiarkan melalui radio gerilya hingga ke markas PBB di New York, mematahkan propaganda Belanda dan memaksa mereka kembali ke meja perundingan.'
+            }
+        ];
+
+        // --- 2. DATA DIPLOMASI ---
+        const dataDiplomasi = [
+            {
+                id: 'linggarjati',
+                tabTitle: 'Linggarjati (1946–1947)',
+                fullTitle: 'Perundingan Linggarjati',
+                date: '10–15 November 1946 (Disahkan 25 Maret 1947)',
+                location: 'Linggarjati, Kuningan, Jawa Barat',
+                delegation: 'RI: Sutan Sjahrir • Belanda: Prof. Schermerhorn • Mediator: Lord Killearn (Inggris)',
+                points: [
+                    'Belanda mengakui secara de facto wilayah Republik Indonesia yang meliputi Sumatra, Jawa, dan Madura.',
+                    'Republik Indonesia dan Belanda akan bekerja sama membentuk Negara Indonesia Serikat (RIS) dengan RI sebagai salah satu negara bagiannya.',
+                    'RIS dan Belanda akan membentuk Uni Indonesia-Belanda dengan Ratu Belanda sebagai ketuanya.'
+                ],
+                impact: 'Indonesia memperoleh pengakuan de facto pertama dari Belanda dan beberapa negara lain (seperti Inggris, AS, dan Mesir), meskipun wilayah RI menyempit dan Belanda kemudian melanggarnya lewat Agresi Militer I.'
+            },
+            {
+                id: 'renville',
+                tabTitle: 'Renville (1948)',
+                fullTitle: 'Perundingan Renville',
+                date: '8 Desember 1947 – 17 Januari 1948',
+                location: 'Di atas kapal perang AS, USS Renville (Teluk Jakarta)',
+                delegation: 'RI: Amir Sjarifuddin • Belanda: R. Abdulkadir Widjojoatmodjo • Mediator: Komisi Tiga Negara (KTN)',
+                points: [
+                    'Belanda hanya mengakui Jawa Tengah, Yogyakarta, dan Sumatra sebagai bagian wilayah Republik Indonesia.',
+                    'Disetujuinya garis demarkasi "Garis Van Mook" yang memisahkan wilayah Indonesia dan daerah pendudukan Belanda.',
+                    'Pasukan TNI yang berada di daerah kantong (wilayah pendudukan Belanda) harus ditarik mundur ke wilayah RI (istiwa Hijrah Divisi Siliwangi).'
+                ],
+                impact: 'Wilayah RI semakin terhimpit secara geografis dan memicu jatuhnya Kabinet Amir Sjarifuddin, namun berhasil menghentikan sementara Agresi Militer Belanda I di bawah pengawasan PBB.'
+            },
+            {
+                id: 'roem-royen',
+                tabTitle: 'Roem-Royen (1949)',
+                fullTitle: 'Perundingan Roem–Royen',
+                date: '14 April – 7 Mei 1949',
+                location: 'Hotel Des Indes, Jakarta',
+                delegation: 'RI: Mr. Mohammad Roem • Belanda: Dr. J.H. van Royen • Mediator: Merle Cochran (UNCI)',
+                points: [
+                    'Pemerintah RI menyetujui penghentian perang gerilya dan bersedia menghadiri Konferensi Meja Bundar (KMB).',
+                    'Belanda menyetujui pengembalian pemerintahan Republik Indonesia ke Yogyakarta.',
+                    'Belanda membebaskan para pemimpin RI yang ditawan (Soekarno, Hatta, dll.) tanpa syarat dan menghentikan operasi militer.'
+                ],
+                impact: 'Menjadi titik balik diplomasi pasca-Agresi Militer Belanda II dan Serangan Umum 1 Maret. Ibu kota Yogyakarta kembali ke tangan RI pada 29 Juni 1949 dan membuka jalan menuju KMB.'
+            },
+            {
+                id: 'kmb',
+                tabTitle: 'KMB (1949)',
+                fullTitle: 'Konferensi Meja Bundar (KMB)',
+                date: '23 Agustus – 2 November 1949',
+                location: 'Den Haag, Belanda',
+                delegation: 'RI: Drs. Moh. Hatta • BFO: Sultan Hamid II • Belanda: J.H. van Maarseveen • UNCI',
+                points: [
+                    'Belanda menyerahkan (mengakui) kedaulatan penuh dan tidak bersyarat kepada Republik Indonesia Serikat (RIS) paling lambat 30 Desember 1949.',
+                    'Masalah status Irian Barat ditunda penyelesaiannya selama satu tahun setelah pengakuan kedaulatan.',
+                    'Dibentuknya Uni Indonesia–Belanda yang bersifat sukarela dan setara.'
+                ],
+                impact: 'Puncak keberhasilan diplomasi Indonesia! Pada 27 Desember 1949, Belanda secara resmi menandatangani pengakuan kedaulatan Indonesia, mengakhiri konflik bersenjata 1945–1949.'
+            }
+        ];
+
+        // --- 3. DATA LINIMASA (1945 - 1949) ---
+        const dataTimeline = [
+            { year: '1945', date: '10 November 1945', type: 'fisik', title: 'Pertempuran Surabaya', desc: 'Perlawanan heroik arek-arek Suroboyo melawan pasukan Inggris selama tiga minggu.' },
+            { year: '1945', date: '15 Desember 1945', type: 'fisik', title: 'Kemenangan Palagan Ambarawa', desc: 'Taktik Supit Urang Kolonel Soedirman memukul mundur pasukan Sekutu ke Semarang.' },
+            { year: '1946', date: '23–24 Maret 1946', type: 'fisik', title: 'Bandung Lautan Api', desc: 'Pembumihangusan Bandung Selatan agar tidak dijadikan markas Sekutu dan NICA.' },
+            { year: '1946', date: '15 November 1946', type: 'diplomasi', title: 'Perundingan Linggarjati', desc: 'Belanda mengakui secara de facto wilayah RI atas Jawa, Sumatra, dan Madura.' },
+            { year: '1946', date: '20 November 1946', type: 'fisik', title: 'Puputan Margarana di Bali', desc: 'Letkol I Gusti Ngurah Rai dan pasukan Ciung Wanara bertempur hingga titik darah penghabisan.' },
+            { year: '1947', date: '21 Juli 1947', type: 'fisik', title: 'Agresi Militer Belanda I', desc: 'Belanda melanggar Perjanjian Linggarjati dan menyerang wilayah perkebunan serta pertambangan RI.' },
+            { year: '1948', date: '17 Januari 1948', type: 'diplomasi', title: 'Perjanjian Renville', desc: 'Perundingan di atas kapal USS Renville yang menghasilkan Garis Van Mook dan hijrahnya TNI.' },
+            { year: '1948', date: '19 Desember 1948', type: 'fisik', title: 'Agresi Militer Belanda II', desc: 'Belanda menyerbu ibu kota Yogyakarta dan menawan Presiden Soekarno serta Wapres Moh. Hatta.' },
+            { year: '1949', date: '1 Maret 1949', type: 'fisik', title: 'Serangan Umum 1 Maret', desc: 'TNI menduduki Yogyakarta selama 6 jam, membuktikan kepada dunia bahwa RI masih eksis.' },
+            { year: '1949', date: '7 Mei 1949', type: 'diplomasi', title: 'Perjanjian Roem–Royen', desc: 'Kesepakatan pengembalian pemerintah RI ke Yogyakarta dan pembebasan pemimpin negara.' },
+            { year: '1949', date: '27 Desember 1949', type: 'diplomasi', title: 'Pengakuan Kedaulatan (Hasil KMB)', desc: 'Belanda resmi mengakui kedaulatan Indonesia setelah Konferensi Meja Bundar di Den Haag.' }
+        ];
+
+        // --- RENDER REVOLUSI FISIK CARDS ---
+        function renderFisikCards() {
+            const container = document.getElementById('fisik-grid');
+            container.innerHTML = dataFisik.map((item, idx) => `
+                <article onclick="openModal('${item.id}')" class="group cursor-pointer bg-white rounded-3xl p-6 border border-stone-200/90 shadow-sm hover:shadow-xl hover:border-merah/40 transform hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-red-50 text-merah text-xs font-bold border border-red-100">
+                                ${item.date}
+                            </span>
+                            <span class="text-xs font-semibold text-stone-400">#0${idx + 1}</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-teksUtama group-hover:text-merah transition-colors mb-2">
+                            ${item.title}
+                        </h3>
+                        <p class="text-xs font-semibold text-emas mb-3 flex items-center gap-1.5">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            ${item.location}
+                        </p>
+                        <p class="text-sm text-teksSekunder leading-relaxed mb-5">
+                            ${item.summary}
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm font-semibold text-merah">
+                        <span>Baca Kisah Lengkap</span>
+                        <span class="transform group-hover:translate-x-1 transition-transform">&rarr;</span>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // --- MODAL HANDLERS ---
+        function openModal(id) {
+            const item = dataFisik.find(d => d.id === id);
+            if (!item) return;
+
+            document.getElementById('modal-date').textContent = item.date;
+            document.getElementById('modal-title').textContent = item.title;
+            document.getElementById('modal-location').textContent = item.location;
+            document.getElementById('modal-figures').textContent = item.figures;
+            document.getElementById('modal-story').textContent = item.story;
+            document.getElementById('modal-impact').textContent = item.impact;
+
+            const modal = document.getElementById('event-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('event-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking backdrop
+        document.getElementById('event-modal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+        // --- RENDER DIPLOMASI TABS ---
+        let activeDiplomasiId = dataDiplomasi[0].id;
+
+        function renderDiplomasiTabs() {
+            const tabsContainer = document.getElementById('diplomasi-tabs');
+            tabsContainer.innerHTML = dataDiplomasi.map(tab => {
+                const isActive = tab.id === activeDiplomasiId;
+                return `
+                    <button onclick="selectDiplomasi('${tab.id}')" class="px-4 py-3 rounded-2xl text-xs sm:text-sm font-bold transition-all text-center ${
+                        isActive 
+                        ? 'bg-white text-merah shadow-sm border border-stone-200/80' 
+                        : 'text-teksSekunder hover:text-teksUtama hover:bg-white/50'
+                    }">
+                        ${tab.tabTitle}
+                    </button>
+                `;
+            }).join('');
+
+            const activeData = dataDiplomasi.find(d => d.id === activeDiplomasiId);
+            const contentContainer = document.getElementById('diplomasi-content');
+            contentContainer.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <div class="lg:col-span-5 space-y-4">
+                        <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold">
+                            ${activeData.date}
+                        </span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-teksUtama">
+                            ${activeData.fullTitle}
+                        </h3>
+                        <div class="p-4 rounded-2xl bg-krem border border-stone-200/70 space-y-3 text-sm">
+                            <div>
+                                <span class="text-xs font-bold uppercase text-stone-400 block">Tempat Perundingan</span>
+                                <span class="font-semibold text-teksUtama">${activeData.location}</span>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase text-stone-400 block">Delegasi & Mediator</span>
+                                <span class="font-medium text-teksSekunder">${activeData.delegation}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+                        <div>
+                            <h4 class="font-bold text-sm uppercase tracking-wider text-merah mb-3">Poin Utama Kesepakatan:</h4>
+                            <ul class="space-y-3">
+                                ${activeData.points.map(pt => `
+                                    <li class="flex items-start gap-3 text-sm sm:text-base text-teksUtama">
+                                        <span class="mt-1 w-5 h-5 rounded-full bg-amber-100 text-emas flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
+                                        <span class="leading-relaxed">${pt}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+
+                        <div class="p-5 rounded-2xl bg-red-50/70 border border-red-200/80">
+                            <h4 class="font-bold text-merah text-sm mb-1">Dampak Strategis bagi Indonesia:</h4>
+                            <p class="text-sm text-teksSekunder leading-relaxed">${activeData.impact}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function selectDiplomasi(id) {
+            activeDiplomasiId = id;
+            renderDiplomasiTabs();
+        }
+
+        // --- RENDER & FILTER LINIMASA ---
+        function filterTimeline(category) {
+            // Update button styling
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-teksUtama text-white transition shadow-sm';
+                } else {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold text-teksSekunder hover:bg-stone-100 transition';
+                }
+            });
+
+            const filtered = category === 'semua' 
+                ? dataTimeline 
+                : dataTimeline.filter(item => item.type === category);
+
+            const container = document.getElementById('timeline-container');
+            container.innerHTML = filtered.map((item, index) => {
+                const isFisik = item.type === 'fisik';
+                const badgeClass = isFisik ? 'bg-red-100 text-merah' : 'bg-amber-100 text-amber-800';
+                const badgeLabel = isFisik ? 'Revolusi Fisik' : 'Diplomasi';
+                const dotColor = isFisik ? 'bg-merah' : 'bg-emas';
+                const isEven = index % 2 === 0;
+
+                return `
+                    <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between pl-10 md:pl-0">
+                        <!-- Center/Left Dot -->
+                        <div class="absolute left-2.5 md:left-1/2 transform md:-translate-x-1/2 w-4 h-4 rounded-full ${dotColor} border-4 border-krem shadow-sm z-10 mt-1.5 md:mt-0"></div>
+
+                        <!-- Card Wrapper (Alternating Left/Right on Desktop) -->
+                        <div class="w-full md:w-[46%] ${isEven ? 'md:mr-auto md:text-right' : 'md:ml-auto md:text-left'}">
+                            <div class="bg-white p-5 sm:p-6 rounded-2xl border border-stone-200/90 shadow-sm hover:shadow-md transition">
+                                <div class="flex flex-wrap items-center gap-2 mb-2 ${isEven ? 'md:justify-end' : 'md:justify-start'}">
+                                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${badgeClass}">${badgeLabel}</span>
+                                    <span class="text-xs font-bold text-stone-500">${item.date}</span>
+                                </div>
+                                <h3 class="font-serif text-lg font-bold text-teksUtama mb-1.5">${item.title}</h3>
+                                <p class="text-sm text-teksSekunder leading-relaxed">${item.desc}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // --- MOBILE MENU TOGGLE ---
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // --- INITIALIZE PAGE ---
+        window.addEventListener('DOMContentLoaded', () => {
+            renderFisikCards();
+            renderDiplomasiTabs();
+            filterTimeline('semua');
+        });
+    </script>
+</body>
+</html>
